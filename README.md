@@ -1,0 +1,4 @@
+A couple utilities for handling ActivityWatch data.
+
+* `concatenate-events.js`: Given two JSON export from ActivityWatch / Raw Data, output a new file which only has the source-level (globalish) metadata from the first file but has full event data from both files. This is useful if you had accidentally recorded the same type of data on two different sources and wanted to combine them into a single source later. Syntax is `node concatenate-events.js input-a.json input-b.json output.json`.
+* `replace-hostname.js`: Given a JSON export from ActivityWatch / Raw Data, output a new file with the hostname property replaced. This is useful if you had a source incorrectly reporting with the wrong hostname, causing ActivityWatch to show your activity as if it came from two PCs. Syntax is `node replace-hostname.js input.json output.json new-hostname`.

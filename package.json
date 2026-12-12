@@ -1,0 +1,11 @@
+{
+  "name": "binki-activitywatch-replace-key",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "stream-json": "^3.9.0"
+  },
+  "type": "module"
+}
